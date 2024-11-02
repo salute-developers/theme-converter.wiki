@@ -1,0 +1,35 @@
+### Структура size вариации: 
+
+|     Поле     |           Описание           |    Тип данных     |     XML (аттрибут)     | Compose (параметр) |   iOS(параметр)    |
+| :----------: | :--------------------------: | :---------------: | :--------------------: | :----------------: | :----------------: |
+|    shape     |         форма кнопки         | токен скругления  |   sd_shapeAppearance   |       shape        |    cornerRadius    |
+|  labelStyle  |    стиль основного текста    | токен типографики | android:textAppearance |     labelStyle     |  titleTypography   |
+|  valueStyle  | стиль дополнительного текста | токен типографики |           -            |     valueStyle     | subtitleTypography |
+|    height    |        высота кнопки         |      number       |   android:minHeight    |       height       |       height       |
+| paddingStart | отступ от начала до контента |      number       |  android:paddingStart  |      paddings      |      paddings      |
+|  paddingEnd  | отступ от контента до конца  |      number       |       paddingEnd       |      paddings      |      paddings      |
+|   minWidth   |  минимальная ширина кнопки   |      number       |    android:minWidth    |      minWidth      |         -          |
+|   iconSize   |        размер иконки         |      number       |      sd_iconSize       |      iconSize      |      iconSize      |
+| spinnerSize  |  размер индикатора загрузки  |      number       |     sd_spinnerSize     |    spinnerSize     |    spinnerSize     |
+|  iconMargin  |  отступ от иконки до текста  |      number       |     sd_iconPadding     |     iconMargin     | iconHorizontalGap  |
+| valueMargin  |   отступ от label до value   |      number       |    sd_valuePadding     |    valueMargin     | titleHorizontalGap |
+
+### Структура color вариации 
+
+| Поле            | Описание                                                                                              | Тип Данных       | XML (аттрибут)    | Compose         | iOS             |
+| --------------- | ----------------------------------------------------------------------------------------------------- | ---------------- | ----------------- | --------------- | --------------- |
+| contentColor    | Цвет контента (label + value + icon + spinner). Позволяет задать цвет одним параметром. Для удобства. | InteractiveColor | -                 | contentColor    | -               |
+| backgroundColor | Цвет фона кнопки                                                                                      | InteractiveColor | backgroundTint    | backgroundColor | backgroundColor |
+| labelColor      | Цвет основного текста                                                                                 | InteractiveColor | android:textColor | labelColor      | titleColor      |
+| valueColor      | Цвет дополнительного текста                                                                           | InteractiveColor | sd_valueTextColor | valueColor      | subtitleColor   |
+| iconColor       | Цвет иконки                                                                                           | InteractiveColor | sd_iconTint       | iconColor       | iconColor       |
+| spinnerColor    | Цвет индикатора загрузки                                                                              | InteractiveColor | sd_spinnerTint    | spinnerColor    | spinnerColor    |
+
+### Структура InteractiveColor
+
+| Поле    | Описание                 | Тип данных  |
+| ------- | ------------------------ | ----------- |
+| default | Цвет по-умолчанию        | токен цвета |
+| focused | Цвет для состояния focus | токен цвета |
+| pressed | Цвет для состояния press | токен цвета |
+| hovered | Цвет для состояния hover | токен цвета |
