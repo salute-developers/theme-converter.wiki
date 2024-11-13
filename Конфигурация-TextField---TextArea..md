@@ -75,7 +75,7 @@
 | ------------- | ------------------------------------------------------------- | ---------- | ------------------ | ------------------ | -------------- |
 | singleLine    | однострочный (text field) или многострочный (text area) режим | Boolean    | android:singleLine | singleLine         |                |
 | disabledAlpha | альфа в состоянии disabled                                    | number     | sd_disabledAlpha   | disabledAlpha      |                |
-| scrollBar     | Настройки скроллбара                                          | ScrollBar  | -                  | scrollBar          |                |
+| scrollBar (только для text area)     | Настройки скроллбара                                          | ScrollBar  | -                  | scrollBar          |                |
 ### Структура ScrollBar
 
 | Поле               | Описание                     | Тип данных       | XML (атрибут)             | Compose (параметр) | iOS (параметр) |
