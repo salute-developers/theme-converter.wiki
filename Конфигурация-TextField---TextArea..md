@@ -1,0 +1,89 @@
+### Структура size вариации
+
+| Поле                       | Описание                                                                 | Тип данных        | XML (атрибут)                 | Compose (параметр)         | iOS (параметр) |
+| -------------------------- | ------------------------------------------------------------------------ | ----------------- | ----------------------------- | -------------------------- | -------------- |
+| shape                      | форма текстового поля                                                    | токен скругления  | sd_shapeAppearance            | shape                      |                |
+| chipGroupStyle             | стиль чип-группы                                                         | ссылка на стиль   | sd_chipGroupStyleOverlay      | chipGroupStyle             |                |
+| chipStyle                  | стиль чипа                                                               | ссылка на стиль   | sd_chipGroupStyleOverlay      | chipStyle                  |                |
+| boxPaddingStart            | отступ в начале текстового поля                                          | number            | sd_boxPaddingStart            | boxPaddingStart            |                |
+| boxPaddingEnd              | отступ в конце текстового поля                                           | number            | sd_boxPaddingEnd              | boxPaddingEnd              |                |
+| boxPaddingTopInnerLabel    | отступ текстового поля сверху, когда есть внутренний лэйбл               | number            | sd_boxPaddingTop              | boxPaddingTopInnerLabel    |                |
+| boxPaddingBottomInnerLabel | отступ текстового поля снизу, когда есть внутренний лэйбл                | number            | sd_boxPaddingBottom           | boxPaddingBottomInnerLabel |                |
+| boxPaddingTopOuterLabel    | отступ текстового поля сверху, когда есть наружный лэйбл                 | number            | sd_boxPaddingTop              | boxPaddingTopOuterLabel    |                |
+| boxPaddingBottomOuterLabel | отступ текстового поля снизу, когда есть наружный лэйбл                  | number            | sd_boxPaddingBottom           | boxPaddingBottomOuterLabel |                |
+| innerLabelPadding          | отступ внутреннего лэйбла снизу                                          | number            | sd_labelPadding               | innerLabelPadding          |                |
+| outerLabelPadding          | отступ наружного лэйбла снизу                                            | number            | sd_labelPadding               | outerLabelPadding          |                |
+| optionalPadding            | отступ optional текста от лэйбла                                         | number            | -                             | optionalPadding            |                |
+| innerHelperTextPadding     | отступ сверху от внутреннего вспомогательного текста (caption / counter) | number            | sd_helperTextPadding          | helperTextPaddingInner     |                |
+| outerHelperTextPadding     | отступ сверху от внешнего вспомогательного текста (caption / counter)    | number            | sd_helperTextPadding          | helperTextPaddingOuter     |                |
+| startContentEndPadding     | отступ за иконкой в начале                                               | number            | sd_iconPadding                | startContentEndPadding     |                |
+| endContentStartPadding     | отступ перед иконкой в конце                                             | number            | sd_actionPadding              | endContentStartPadding     |                |
+| chipsPadding               | отступ от чипов до края текстового поля                                  | number            | sd_chipsPadding               | chipsPadding               |                |
+| boxMinHeight               | минимальная высота текстового поля                                       | number            | sd_boxMinHeight               | boxMinHeight               |                |
+| alignmentLineHeight        | высота первой строки контента                                            | number            | sd_alignmentLineHeight        | alignmentLineHeight        |                |
+| iconSize                   | размер иконки                                                            | number            | sd_iconSize,<br>sd_actionSize | iconSize                   |                |
+| innerLabelStyle            | стиль внутреннего лэйбла                                                 | токен типографики | sd_labelAppearance            | innerLabelStyle            |                |
+| outerLabelStyle            | стиль внешнего лэйбла                                                    | токен типографики | sd_labelAppearance            | outerLabelStyle            |                |
+| innerOptionalStyle         | стиль внутренего optional текста                                         | токен типографики | -                             | innerOptionalStyle         |                |
+| outerOptionalStyle         | стиль внешнего optional текста                                           | токен типографики | -                             | outerOptionalStyle         |                |
+| valueStyle                 | стиль основного поля                                                     | токен типографики | sd_valueAppearance            | valueStyle                 |                |
+| captionStyle               | стиль надписи                                                            | токен типографики | sd_captionAppearance          | captionStyle               |                |
+| counterStyle               | стиль счетчика                                                           | токен типографики | sd_counterAppearance          | counterStyle               |                |
+| placeholderStyle           | стиль плэйсхолдера                                                       | токен типографики | sd_placeholderAppearance      | placeholderStyle           |                |
+| indicator                  | Indicator                                                                | -                 | -                             | -                          | -              |
+### Структура Indicator
+
+| Поле       | Описание                                        | Тип данных        | XML (атрибут) | Compose (параметр) | iOS (параметр) |
+| ---------- | ----------------------------------------------- | ----------------- | ------------- | ------------------ | -------------- |
+| labelStart | Настройки индикатора в начале label             | IndicatorSettings | -             | -                  | -              |
+| labelEnd   | Настройки индикатора в конце label              | IndicatorSettings | -             | -                  | -              |
+| fieldStart | Настройки индикатора у текстового поля в начале | IndicatorSettings | -             | -                  | -              |
+| fieldEnd   | Настройки индикатора у текстового поля в конце  | IndicatorSettings | -             | -                  | -              |
+### Структура IndicatorSettings
+
+| Поле              | Описание                         | Тип данных | XML (атрибут)       | Compose (параметр)                                                                                                       | iOS (параметр) |
+| ----------------- | -------------------------------- | ---------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------ | -------------- |
+| size              | Размер индикатора                | number     | sd_indicatorSize    | labelIndicatorSize,<br>fieldIndicatorSize                                                                                |                |
+| horizontalPadding | Горизонтальный отступ индикатора | number     | sd_indicatorOffsetX | startLabelHorizontalPadding, <br>endLabelHorizontalPadding,<br>startFieldHorizontalPadding,<br>endFieldHorizontalPadding |                |
+| verticalPadding   | Вертикальный отступ индикатора   | number     | sd_indicatorOffsetY | startLabelVerticalPadding, <br>endLabelVerticalPadding,<br>startFieldVerticalPadding,<br>endFieldVerticalPadding         |                |
+### Структура color вариации
+
+| Поле                                            | Описание                                       | Тип данных       | XML (атрибут)       | Compose (параметр)                              | iOS (параметр) |
+| ----------------------------------------------- | ---------------------------------------------- | ---------------- | ------------------- | ----------------------------------------------- | -------------- |
+| valueColor                                      | цвет основного текста                          | InteractiveColor | sd_valueColor       | valueColor                                      |                |
+| valueColorReadOnly                              | цвет основного текста в состоянии readOnly     | InteractiveColor | sd_valueColor       | valueColorReadOnly                              |                |
+| innerLabelColor                                 | цвет внутреннего лэйбла                        | InteractiveColor | sd_labelColor       | innerLabelColor                                 |                |
+| outerLabelColor                                 | цвет внешнего лэйбла                           | InteractiveColor | sd_labelColor       | outerLabelColor                                 |                |
+| outerLabelColorReadOnly                         | цвет внешнего лэйбла в состоянии readOnly      | InteractiveColor | sd_labelColor       | outerLabelColorReadOnly                         |                |
+| captionColor                                    | цвет надписи (надпись снизу)                   | InteractiveColor | sd_captionColor     | captionColor                                    |                |
+| captionColorReadOnly                            | цвет надписи в состоянии readOnly              | InteractiveColor | sd_captionColor     | captionColorReadOnly                            |                |
+| startContentColor                               | цвет контента в начале                         | InteractiveColor | sd_iconTint         | startContentColor                               |                |
+| endContentColor                                 | цвет контента в конце                          | InteractiveColor | sd_actionTint       | endContentColor                                 |                |
+| optionalColor                                   | цвет optional текста                           | InteractiveColor | -                   | optionalColor                                   |                |
+| counterColor                                    | цвет счетчика                                  | InteractiveColor | sd_counterColor     | counterColor                                    |                |
+| placeholderColor                                | цвет плэйсхолдера                              | InteractiveColor | sd_placeholderColor | placeholderColor                                |                |
+| placeholderColorReadOnly                        | цвет плэйсхолдера в состоянии readOnly         | InteractiveColor | sd_placeholderColor | placeholderColorReadOnly                        |                |
+| backgroundColor (для clear отсутствует)         | цвет фона текстового поля                      | InteractiveColor | sd_boxTint          | backgroundColor (для clear отсутствует)         |                |
+| backgroundColorReadOnly (для clear отсутствует) | цвет фона текстового поля в состоянии readOnly | InteractiveColor | sd_boxTint          | backgroundColorReadOnly (для clear отсутствует) |                |
+| indicatorColor                                  | цвет required индикатора                       | InteractiveColor | -                   | indicatorColor                                  |                |
+| cursorColor                                     | цвет курсора                                   | InteractiveColor | -                   | cursorColor                                     |                |
+| dividerColor (только для clear)                 | цвет разделителя (только для clear)            | InteractiveColor | -                   | dividerColor (только для clear)                 |                |
+### Структура Invariant
+
+
+| Поле          | Описание                                                      | Тип данных | XML (атрибут)      | Compose (параметр) | iOS (параметр) |
+| ------------- | ------------------------------------------------------------- | ---------- | ------------------ | ------------------ | -------------- |
+| singleLine    | однострочный (text field) или многострочный (text area) режим | Boolean    | android:singleLine | singleLine         |                |
+| disabledAlpha | альфа в состоянии disabled                                    | number     | sd_disabledAlpha   | disabledAlpha      |                |
+| scrollBar     | Настройки скроллбара                                          | ScrollBar  | -                  | scrollBar          |                |
+### Структура ScrollBar
+
+| Поле               | Описание                     | Тип данных       | XML (атрибут)             | Compose (параметр) | iOS (параметр) |
+| ------------------ | ---------------------------- | ---------------- | ------------------------- | ------------------ | -------------- |
+| indicatorThickness | толщина индикатора прокрутки | number           | sd_scrollBarThickness     | indicatorThickness |                |
+| indicatorColor     | цвет индикатора прокрутки    | InteractiveColor | sd_scrollBarTrackColor    | indicatorColor     |                |
+| backgroundColor    | цвет фона полосы прокрутки   | InteractiveColor | sd_scrollBarThumbColor    | backgroundColor    |                |
+| paddingTop         | отступ сверху                | number           | sd_scrollBarPaddingTop    | padding.top        |                |
+| paddingBottom      | отступ снизу                 | number           | sd_scrollBarPaddingBottom | padding.bottom     |                |
+| paddingStart       | отступ в начале              | number           | sd_scrollBarPaddingStart  | padding.start      |                |
+| paddingEnd         | отступ в конце               | number           | sd_scrollBarPaddingEnd    | padding.end        |                |
