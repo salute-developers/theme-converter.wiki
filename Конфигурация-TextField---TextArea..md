@@ -18,9 +18,9 @@
 | outerHelperTextPadding     | отступ сверху от внешнего вспомогательного текста (caption / counter)    | number            | sd_helperTextPadding          | helperTextPaddingOuter     | captionTopPadding               |
 | startContentEndPadding     | отступ за иконкой в начале                                               | number            | sd_iconPadding                | startContentEndPadding     | -               |
 | endContentStartPadding     | отступ перед иконкой в конце                                             | number            | sd_actionPadding              | endContentStartPadding     | iconPadding |
-| chipsPadding               | отступ от чипов до края текстового поля                                  | number            | sd_chipsPadding               | chipsPadding               |                |
-| boxMinHeight               | минимальная высота текстового поля                                       | number            | sd_boxMinHeight               | boxMinHeight               |                |
-| alignmentLineHeight        | высота первой строки контента                                            | number            | sd_alignmentLineHeight        | alignmentLineHeight        |                |
+| chipsPadding               | отступ от чипов до края текстового поля                                  | number            | sd_chipsPadding               | chipsPadding               | chipContainerHorizontalPadding              |
+| boxMinHeight               | минимальная высота текстового поля                                       | number            | sd_boxMinHeight               | boxMinHeight               | -               |
+| alignmentLineHeight        | высота первой строки контента                                            | number            | sd_alignmentLineHeight        | alignmentLineHeight        | -               |
 | iconSize                   | размер иконки                                                            | number            | sd_iconSize,<br>sd_actionSize | iconSize                   |  iconSize              |
 | innerLabelStyle            | стиль внутреннего лэйбла                                                 | токен типографики | sd_labelAppearance            | innerLabelStyle            |  innerTitleTypography              |
 | outerLabelStyle            | стиль внешнего лэйбла                                                    | токен типографики | sd_labelAppearance            | outerLabelStyle            |  titleTypography              |
@@ -36,8 +36,16 @@
 | textAfterLeadingPadding | отступ спереди для TextAfter  | number                 | -                             | -                          | textAfterLeadingPadding              |
 | textAfterLeadingPadding | отступ сзади для TextAfter  | number                 | -                             | -                          | textAfterTrailingPadding              |
 | iconActionSize | размер IconAction  | number                 | -                             | -                          | iconActionSize              |
+| iconActionPadding | отступ слева от ContentRight до Content  | number                 | -                             | -                          | iconActionPadding              |
 | cornerRadius | радиус скругления бэкграунда для текстового поля | number                 | -                             | -                          | cornerRadius 
 | borderWidth | ширина линии границы бэкграунда для текстового поля | number                 | -                             | -                          | borderWidth               |
+| lineWidth | высота линии под текстовым полем в Clear | number                 | -                             | -                          | lineWidth               |
+| fieldHeight | высота контейнера Field | number                 | -                             | -                          | fieldHeight               |
+| multipleValueHorizontalPadding | горизонтальный оступ между чипами | number                 | -                             | -                          | multipleValueHorizontalPadding               |
+| textInputPaddings.top | В TextField отступ сверху от текстового ввода до верхней границы Content | number                 | -                             | -                          | textInputPaddings.top               |
+| textInputPaddings.leading | В TextField отступ слева от текстового ввода до левой границы Content | number                 | -                             | -                          | textInputPaddings.leading               |
+| textInputPaddings.trailing | В TextField отступ справа от текстового ввода до правой границы Content | number                 | -                             | -                          | textInputPaddings.trailing               |
+| textInputPaddings.bottom | В TextField отступ снизу от текстового ввода до нижней границы Content | number                 | -                             | -                          | textInputPaddings.bottom               |
 ### Структура Indicator
 
 | Поле       | Описание                                        | Тип данных        | XML (атрибут) | Compose (параметр) | iOS (параметр) |
