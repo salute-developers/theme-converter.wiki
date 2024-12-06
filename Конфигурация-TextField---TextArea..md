@@ -2,21 +2,21 @@
 
 | Поле                       | Описание                                                                 | Тип данных        | XML (атрибут)                 | Compose (параметр)         | iOS (параметр) |
 | -------------------------- | ------------------------------------------------------------------------ | ----------------- | ----------------------------- | -------------------------- | -------------- |
-| shape                      | форма текстового поля                                                    | токен скругления  | sd_shapeAppearance            | shape                      |                |
-| chipGroupStyle             | стиль чип-группы                                                         | ссылка на стиль   | sd_chipGroupStyleOverlay      | chipGroupStyle             |                |
-| chipStyle                  | стиль чипа                                                               | ссылка на стиль   | sd_chipGroupStyleOverlay      | chipStyle                  |                |
-| boxPaddingStart            | отступ в начале текстового поля                                          | number            | sd_boxPaddingStart            | boxPaddingStart            |                |
-| boxPaddingEnd              | отступ в конце текстового поля                                           | number            | sd_boxPaddingEnd              | boxPaddingEnd              |                |
-| boxPaddingTopInnerLabel    | отступ текстового поля сверху, когда есть внутренний лэйбл               | number            | sd_boxPaddingTop              | boxPaddingTopInnerLabel    |                |
-| boxPaddingBottomInnerLabel | отступ текстового поля снизу, когда есть внутренний лэйбл                | number            | sd_boxPaddingBottom           | boxPaddingBottomInnerLabel |                |
-| boxPaddingTopOuterLabel    | отступ текстового поля сверху, когда есть наружный лэйбл                 | number            | sd_boxPaddingTop              | boxPaddingTopOuterLabel    |                |
-| boxPaddingBottomOuterLabel | отступ текстового поля снизу, когда есть наружный лэйбл                  | number            | sd_boxPaddingBottom           | boxPaddingBottomOuterLabel |                |
+| shape                      | форма текстового поля                                                    | токен скругления  | sd_shapeAppearance            | shape                      | -               |
+| chipGroupStyle             | стиль чип-группы                                                         | ссылка на стиль   | sd_chipGroupStyleOverlay      | chipGroupStyle             | -               |
+| chipStyle                  | стиль чипа                                                               | ссылка на стиль   | sd_chipGroupStyleOverlay      | chipStyle                  | Можно передать ChipData.ChipAppearance               |
+| boxPaddingStart            | отступ в начале текстового поля                                          | number            | sd_boxPaddingStart            | boxPaddingStart            |  fieldHorizontalPadding              |
+| boxPaddingEnd              | отступ в конце текстового поля                                           | number            | sd_boxPaddingEnd              | boxPaddingEnd              | fieldHorizontalPadding               |
+| boxPaddingTopInnerLabel    | отступ текстового поля сверху, когда есть внутренний лэйбл               | number            | sd_boxPaddingTop              | boxPaddingTopInnerLabel    | -               |
+| boxPaddingBottomInnerLabel | отступ текстового поля снизу, когда есть внутренний лэйбл                | number            | sd_boxPaddingBottom           | boxPaddingBottomInnerLabel | -               |
+| boxPaddingTopOuterLabel    | отступ текстового поля сверху, когда есть наружный лэйбл                 | number            | sd_boxPaddingTop              | boxPaddingTopOuterLabel    | -               |
+| boxPaddingBottomOuterLabel | отступ текстового поля снизу, когда есть наружный лэйбл                  | number            | sd_boxPaddingBottom           | boxPaddingBottomOuterLabel | -               |
 | innerLabelPadding          | отступ внутреннего лэйбла снизу                                          | number            | sd_labelPadding               | innerLabelPadding          | titleInnerPadding            |
 | outerLabelPadding          | отступ наружного лэйбла снизу                                            | number            | sd_labelPadding               | outerLabelPadding          | titleBottomPadding |
-| optionalPadding            | отступ optional текста от лэйбла                                         | number            | -                             | optionalPadding            |                |
+| optionalPadding            | отступ optional текста от лэйбла                                         | number            | -                             | optionalPadding            | -               |
 | innerHelperTextPadding     | отступ сверху от внутреннего вспомогательного текста (caption / counter) | number            | sd_helperTextPadding          | helperTextPaddingInner     | captionTopPadding |
 | outerHelperTextPadding     | отступ сверху от внешнего вспомогательного текста (caption / counter)    | number            | sd_helperTextPadding          | helperTextPaddingOuter     | captionTopPadding               |
-| startContentEndPadding     | отступ за иконкой в начале                                               | number            | sd_iconPadding                | startContentEndPadding     |                |
+| startContentEndPadding     | отступ за иконкой в начале                                               | number            | sd_iconPadding                | startContentEndPadding     | -               |
 | endContentStartPadding     | отступ перед иконкой в конце                                             | number            | sd_actionPadding              | endContentStartPadding     | iconPadding |
 | chipsPadding               | отступ от чипов до края текстового поля                                  | number            | sd_chipsPadding               | chipsPadding               |                |
 | boxMinHeight               | минимальная высота текстового поля                                       | number            | sd_boxMinHeight               | boxMinHeight               |                |
@@ -31,6 +31,13 @@
 | counterStyle               | стиль счетчика                                                           | токен типографики | sd_counterAppearance          | counterStyle               | counterTypography               |
 | placeholderStyle           | стиль плэйсхолдера                                                       | токен типографики | sd_placeholderAppearance      | placeholderStyle           | textTypography               |
 | indicator                  | Indicator                                                                | -                 | -                             | -                          | -              |
+| textBeforeLeadingPadding | отступ спереди для TextBefore  | number                 | -                             | -                          | textBeforeLeadingPadding              |
+| textBeforeTrailingPadding | отступ сзади для TextBefore  | number                 | -                             | -                          | textBeforeTrailingPadding              |
+| textAfterLeadingPadding | отступ спереди для TextAfter  | number                 | -                             | -                          | textAfterLeadingPadding              |
+| textAfterLeadingPadding | отступ сзади для TextAfter  | number                 | -                             | -                          | textAfterTrailingPadding              |
+| iconActionSize | размер IconAction  | number                 | -                             | -                          | iconActionSize              |
+| cornerRadius | радиус скругления бэкграунда для текстового поля | number                 | -                             | -                          | cornerRadius 
+| borderWidth | ширина линии границы бэкграунда для текстового поля | number                 | -                             | -                          | borderWidth               |
 ### Структура Indicator
 
 | Поле       | Описание                                        | Тип данных        | XML (атрибут) | Compose (параметр) | iOS (параметр) |
