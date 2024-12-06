@@ -11,25 +11,25 @@
 | boxPaddingBottomInnerLabel | отступ текстового поля снизу, когда есть внутренний лэйбл                | number            | sd_boxPaddingBottom           | boxPaddingBottomInnerLabel |                |
 | boxPaddingTopOuterLabel    | отступ текстового поля сверху, когда есть наружный лэйбл                 | number            | sd_boxPaddingTop              | boxPaddingTopOuterLabel    |                |
 | boxPaddingBottomOuterLabel | отступ текстового поля снизу, когда есть наружный лэйбл                  | number            | sd_boxPaddingBottom           | boxPaddingBottomOuterLabel |                |
-| innerLabelPadding          | отступ внутреннего лэйбла снизу                                          | number            | sd_labelPadding               | innerLabelPadding          |                |
-| outerLabelPadding          | отступ наружного лэйбла снизу                                            | number            | sd_labelPadding               | outerLabelPadding          |                |
+| innerLabelPadding          | отступ внутреннего лэйбла снизу                                          | number            | sd_labelPadding               | innerLabelPadding          | titleInnerPadding            |
+| outerLabelPadding          | отступ наружного лэйбла снизу                                            | number            | sd_labelPadding               | outerLabelPadding          | titleBottomPadding |
 | optionalPadding            | отступ optional текста от лэйбла                                         | number            | -                             | optionalPadding            |                |
-| innerHelperTextPadding     | отступ сверху от внутреннего вспомогательного текста (caption / counter) | number            | sd_helperTextPadding          | helperTextPaddingInner     |                |
-| outerHelperTextPadding     | отступ сверху от внешнего вспомогательного текста (caption / counter)    | number            | sd_helperTextPadding          | helperTextPaddingOuter     |                |
+| innerHelperTextPadding     | отступ сверху от внутреннего вспомогательного текста (caption / counter) | number            | sd_helperTextPadding          | helperTextPaddingInner     | captionTopPadding |
+| outerHelperTextPadding     | отступ сверху от внешнего вспомогательного текста (caption / counter)    | number            | sd_helperTextPadding          | helperTextPaddingOuter     | captionTopPadding               |
 | startContentEndPadding     | отступ за иконкой в начале                                               | number            | sd_iconPadding                | startContentEndPadding     |                |
-| endContentStartPadding     | отступ перед иконкой в конце                                             | number            | sd_actionPadding              | endContentStartPadding     |                |
+| endContentStartPadding     | отступ перед иконкой в конце                                             | number            | sd_actionPadding              | endContentStartPadding     | iconPadding |
 | chipsPadding               | отступ от чипов до края текстового поля                                  | number            | sd_chipsPadding               | chipsPadding               |                |
 | boxMinHeight               | минимальная высота текстового поля                                       | number            | sd_boxMinHeight               | boxMinHeight               |                |
 | alignmentLineHeight        | высота первой строки контента                                            | number            | sd_alignmentLineHeight        | alignmentLineHeight        |                |
-| iconSize                   | размер иконки                                                            | number            | sd_iconSize,<br>sd_actionSize | iconSize                   |                |
-| innerLabelStyle            | стиль внутреннего лэйбла                                                 | токен типографики | sd_labelAppearance            | innerLabelStyle            |                |
-| outerLabelStyle            | стиль внешнего лэйбла                                                    | токен типографики | sd_labelAppearance            | outerLabelStyle            |                |
-| innerOptionalStyle         | стиль внутренего optional текста                                         | токен типографики | -                             | innerOptionalStyle         |                |
-| outerOptionalStyle         | стиль внешнего optional текста                                           | токен типографики | -                             | outerOptionalStyle         |                |
-| valueStyle                 | стиль основного поля                                                     | токен типографики | sd_valueAppearance            | valueStyle                 |                |
-| captionStyle               | стиль надписи                                                            | токен типографики | sd_captionAppearance          | captionStyle               |                |
-| counterStyle               | стиль счетчика                                                           | токен типографики | sd_counterAppearance          | counterStyle               |                |
-| placeholderStyle           | стиль плэйсхолдера                                                       | токен типографики | sd_placeholderAppearance      | placeholderStyle           |                |
+| iconSize                   | размер иконки                                                            | number            | sd_iconSize,<br>sd_actionSize | iconSize                   |  iconSize              |
+| innerLabelStyle            | стиль внутреннего лэйбла                                                 | токен типографики | sd_labelAppearance            | innerLabelStyle            |  innerTitleTypography              |
+| outerLabelStyle            | стиль внешнего лэйбла                                                    | токен типографики | sd_labelAppearance            | outerLabelStyle            |  titleTypography              |
+| innerOptionalStyle         | стиль внутренего optional текста                                         | токен типографики | -                             | innerOptionalStyle         | innerTitleTypography               |
+| outerOptionalStyle         | стиль внешнего optional текста                                           | токен типографики | -                             | outerOptionalStyle         | titleTypography               |
+| valueStyle                 | стиль основного поля                                                     | токен типографики | sd_valueAppearance            | valueStyle                 | textTypography               |
+| captionStyle               | стиль надписи                                                            | токен типографики | sd_captionAppearance          | captionStyle               | captionTypography               |
+| counterStyle               | стиль счетчика                                                           | токен типографики | sd_counterAppearance          | counterStyle               | counterTypography               |
+| placeholderStyle           | стиль плэйсхолдера                                                       | токен типографики | sd_placeholderAppearance      | placeholderStyle           | textTypography               |
 | indicator                  | Indicator                                                                | -                 | -                             | -                          | -              |
 ### Структура Indicator
 
@@ -50,7 +50,7 @@
 
 | Поле                                            | Описание                                       | Тип данных       | XML (атрибут)       | Compose (параметр)                              | iOS (параметр) |
 | ----------------------------------------------- | ---------------------------------------------- | ---------------- | ------------------- | ----------------------------------------------- | -------------- |
-| valueColor                                      | цвет основного текста                          | InteractiveColor | sd_valueColor       | valueColor                                      |                |
+| valueColor                                      | цвет основного текста                          | InteractiveColor | sd_valueColor       | valueColor                                      |  textColor              |
 | valueColorReadOnly                              | цвет основного текста в состоянии readOnly     | InteractiveColor | sd_valueColor       | valueColorReadOnly                              |                |
 | innerLabelColor                                 | цвет внутреннего лэйбла                        | InteractiveColor | sd_labelColor       | innerLabelColor                                 |                |
 | outerLabelColor                                 | цвет внешнего лэйбла                           | InteractiveColor | sd_labelColor       | outerLabelColor                                 |                |
