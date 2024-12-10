@@ -31,21 +31,29 @@
 | counterStyle               | стиль счетчика                                                           | токен типографики | sd_counterAppearance          | counterStyle               | counterTypography               |
 | placeholderStyle           | стиль плэйсхолдера                                                       | токен типографики | sd_placeholderAppearance      | placeholderStyle           | textTypography               |
 | indicator                  | Indicator                                                                | -                 | -                             | -                          | -              |
-| textBeforeLeadingPadding | отступ спереди для TextBefore  | number                 | -                             | -                          | textBeforeLeadingPadding              |
-| textBeforeTrailingPadding | отступ сзади для TextBefore  | number                 | -                             | -                          | textBeforeTrailingPadding              |
-| textAfterLeadingPadding | отступ спереди для TextAfter  | number                 | -                             | -                          | textAfterLeadingPadding              |
-| textAfterLeadingPadding | отступ сзади для TextAfter  | number                 | -                             | -                          | textAfterTrailingPadding              |
-| iconActionSize | размер IconAction  | number                 | -                             | -                          | iconActionSize              |
-| iconActionPadding | отступ слева от ContentRight до Content  | number                 | -                             | -                          | iconActionPadding              |
-| cornerRadius | радиус скругления бэкграунда для текстового поля | number                 | -                             | -                          | cornerRadius 
-| borderWidth | ширина линии границы бэкграунда для текстового поля | number                 | -                             | -                          | borderWidth               |
-| lineWidth | высота линии под текстовым полем в Clear | number                 | -                             | -                          | lineWidth               |
-| fieldHeight | высота контейнера Field | number                 | -                             | -                          | fieldHeight               |
-| multipleValueHorizontalPadding | горизонтальный оступ между чипами | number                 | -                             | -                          | multipleValueHorizontalPadding               |
-| textInputPaddings.top | В TextField отступ сверху от текстового ввода до верхней границы Content | number                 | -                             | -                          | textInputPaddings.top               |
-| textInputPaddings.leading | В TextField отступ слева от текстового ввода до левой границы Content | number                 | -                             | -                          | textInputPaddings.leading               |
-| textInputPaddings.trailing | В TextField отступ справа от текстового ввода до правой границы Content | number                 | -                             | -                          | textInputPaddings.trailing               |
-| textInputPaddings.bottom | В TextField отступ снизу от текстового ввода до нижней границы Content | number                 | -                             | -                          | textInputPaddings.bottom               |
+
+### Параметры размера в iOS
+
+| Поле                           | Описание                                                       | iOS (параметр)                   |
+| ------------------------------ | ------------------------------------------------------------- | -------------------------------- |
+| textBeforeLeadingPadding       | Отступ спереди для текста перед элементом                    | textBeforeLeadingPadding        |
+| textBeforeTrailingPadding      | Отступ сзади для текста перед элементом                      | textBeforeTrailingPadding       |
+| textAfterLeadingPadding        | Отступ спереди для текста после элемента                     | textAfterLeadingPadding         |
+| textAfterTrailingPadding       | Отступ сзади для текста после элемента                       | textAfterTrailingPadding        |
+| iconActionSize                 | Размер иконки действия                                        | iconActionSize                  |
+| iconActionPadding              | Отступ слева от ContentRight до Content                      | iconActionPadding               |
+| cornerRadius                   | Радиус скругления бэкграунда для текстового поля             | cornerRadius                    |
+| borderWidth                    | Ширина линии границы бэкграунда для текстового поля          | borderWidth                     |
+| lineWidth                      | Высота линии под текстовым полем в Clear                     | lineWidth                       |
+| fieldHeight                    | Высота контейнера для поля                                    | fieldHeight                     |
+| multipleValueHorizontalPadding | Горизонтальный отступ между чипами                           | multipleValueHorizontalPadding  |
+| textInputPaddings.top          | Отступ сверху от текстового ввода до верхней границы Content | textInputPaddings.top           |
+| textInputPaddings.leading      | Отступ слева от текстового ввода до левой границы Content    | textInputPaddings.leading       |
+| textInputPaddings.trailing     | Отступ справа от текстового ввода до правой границы Content  | textInputPaddings.trailing      |
+| textInputPaddings.bottom       | Отступ снизу от текстового ввода до нижней границы Content   | textInputPaddings.bottom        |
+
+
+
 ### Структура Indicator
 
 | Поле       | Описание                                        | Тип данных        | XML (атрибут) | Compose (параметр) | iOS (параметр) |
@@ -66,23 +74,64 @@
 | Поле                                            | Описание                                       | Тип данных       | XML (атрибут)       | Compose (параметр)                              | iOS (параметр) |
 | ----------------------------------------------- | ---------------------------------------------- | ---------------- | ------------------- | ----------------------------------------------- | -------------- |
 | valueColor                                      | цвет основного текста                          | InteractiveColor | sd_valueColor       | valueColor                                      |  textColor              |
-| valueColorReadOnly                              | цвет основного текста в состоянии readOnly     | InteractiveColor | sd_valueColor       | valueColorReadOnly                              |                |
-| innerLabelColor                                 | цвет внутреннего лэйбла                        | InteractiveColor | sd_labelColor       | innerLabelColor                                 |                |
-| outerLabelColor                                 | цвет внешнего лэйбла                           | InteractiveColor | sd_labelColor       | outerLabelColor                                 |                |
-| outerLabelColorReadOnly                         | цвет внешнего лэйбла в состоянии readOnly      | InteractiveColor | sd_labelColor       | outerLabelColorReadOnly                         |                |
-| captionColor                                    | цвет надписи (надпись снизу)                   | InteractiveColor | sd_captionColor     | captionColor                                    |                |
-| captionColorReadOnly                            | цвет надписи в состоянии readOnly              | InteractiveColor | sd_captionColor     | captionColorReadOnly                            |                |
-| startContentColor                               | цвет контента в начале                         | InteractiveColor | sd_iconTint         | startContentColor                               |                |
-| endContentColor                                 | цвет контента в конце                          | InteractiveColor | sd_actionTint       | endContentColor                                 |                |
-| optionalColor                                   | цвет optional текста                           | InteractiveColor | -                   | optionalColor                                   |                |
-| counterColor                                    | цвет счетчика                                  | InteractiveColor | sd_counterColor     | counterColor                                    |                |
-| placeholderColor                                | цвет плэйсхолдера                              | InteractiveColor | sd_placeholderColor | placeholderColor                                |                |
-| placeholderColorReadOnly                        | цвет плэйсхолдера в состоянии readOnly         | InteractiveColor | sd_placeholderColor | placeholderColorReadOnly                        |                |
-| backgroundColor (для clear отсутствует)         | цвет фона текстового поля                      | InteractiveColor | sd_boxTint          | backgroundColor (для clear отсутствует)         |                |
-| backgroundColorReadOnly (для clear отсутствует) | цвет фона текстового поля в состоянии readOnly | InteractiveColor | sd_boxTint          | backgroundColorReadOnly (для clear отсутствует) |                |
-| indicatorColor                                  | цвет required индикатора                       | InteractiveColor | -                   | indicatorColor                                  |                |
-| cursorColor                                     | цвет курсора                                   | InteractiveColor | -                   | cursorColor                                     |                |
-| dividerColor (только для clear)                 | цвет разделителя (только для clear)            | InteractiveColor | -                   | dividerColor (только для clear)                 |                |
+| valueColorReadOnly                              | цвет основного текста в состоянии readOnly     | InteractiveColor | sd_valueColor       | valueColorReadOnly                              | –               |
+| innerLabelColor                                 | цвет внутреннего лэйбла                        | InteractiveColor | sd_labelColor       | innerLabelColor                                 | titleColor               |
+| outerLabelColor                                 | цвет внешнего лэйбла                           | InteractiveColor | sd_labelColor       | outerLabelColor                                 | titleColor               |
+| outerLabelColorReadOnly                         | цвет внешнего лэйбла в состоянии readOnly      | InteractiveColor | sd_labelColor       | outerLabelColorReadOnly                         | –               |
+| captionColor                                    | цвет надписи (надпись снизу)                   | InteractiveColor | sd_captionColor     | captionColor                                    | captionColorDefault               |
+| captionColorReadOnly                            | цвет надписи в состоянии readOnly              | InteractiveColor | sd_captionColor     | captionColorReadOnly                            | –               |
+| startContentColor                               | цвет контента в начале                         | InteractiveColor | sd_iconTint         | startContentColor                               | –               |
+| endContentColor                                 | цвет контента в конце                          | InteractiveColor | sd_actionTint       | endContentColor                                 | –               |
+| optionalColor                                   | цвет optional текста                           | InteractiveColor | -                   | optionalColor                                   | optionalTitleColor               |
+| counterColor                                    | цвет счетчика                                  | InteractiveColor | sd_counterColor     | counterColor                                    | counterColorDefault               |
+| placeholderColor                                | цвет плэйсхолдера                              | InteractiveColor | sd_placeholderColor | placeholderColor                                | textTypography               |
+| placeholderColorReadOnly                        | цвет плэйсхолдера в состоянии readOnly         | InteractiveColor | sd_placeholderColor | placeholderColorReadOnly                        | –               |
+| backgroundColor (для clear отсутствует)         | цвет фона текстового поля                      | InteractiveColor | sd_boxTint          | backgroundColor (для clear отсутствует)         |  backgroundColorDefault              |
+| backgroundColorReadOnly (для clear отсутствует) | цвет фона текстового поля в состоянии readOnly | InteractiveColor | sd_boxTint          | backgroundColorReadOnly (для clear отсутствует) | –               |
+| indicatorColor                                  | цвет required индикатора                       | InteractiveColor | -                   | indicatorColor                                  | requiredIndicatorColor               |
+| cursorColor                                     | цвет курсора                                   | InteractiveColor | -                   | cursorColor                                     | cursorColor               |
+| dividerColor (только для clear)                 | цвет разделителя (только для clear)            | InteractiveColor | -                   | dividerColor (только для clear)                 | lineColor               |
+
+### Параметры iOS для цвета
+
+| Поле                     | Описание                                     | iOS (параметр)             |
+| ------------------------ | -------------------------------------------- | -------------------------- |
+| textColorError          | Цвет текста для состояния ошибки             | textColorError            |
+| textColorWarning        | Цвет текста для состояния предупреждения     | textColorWarning          |
+| textColorSuccess        | Цвет текста для состояния успеха             | textColorSuccess          |
+| disabledAlpha           | Уровень прозрачности для состояния disabled  | disabledAlpha             |
+| focusedBackgroundColor  | Цвет фона для состояния фокуса               | focusedBackgroundColor    |
+| focusedLineColor        | Цвет линии для состояния фокуса              | focusedLineColor          |
+| focusedLineColorError   | Цвет линии для состояния ошибки при фокусе   | focusedLineColorError     |
+| focusedLineColorWarning | Цвет линии для состояния предупреждения при фокусе | focusedLineColorWarning   |
+| focusedLineColorSuccess | Цвет линии для состояния успеха при фокусе   | focusedLineColorSuccess   |
+| borderColorError        | Цвет границы для состояния ошибки            | borderColorError          |
+| borderColorWarning      | Цвет границы для состояния предупреждения    | borderColorWarning        |
+| borderColorSuccess      | Цвет границы для состояния успеха            | borderColorSuccess        |
+| backgroundColorError    | Цвет фона для состояния ошибки               | backgroundColorError      |
+| backgroundColorWarning  | Цвет фона для состояния предупреждения       | backgroundColorWarning    |
+| backgroundColorSuccess  | Цвет фона для состояния успеха               | backgroundColorSuccess    |
+| captionColorError       | Цвет подписи для состояния ошибки            | captionColorError         |
+| captionColorWarning     | Цвет подписи для состояния предупреждения    | captionColorWarning       |
+| captionColorSuccess     | Цвет подписи для состояния успеха            | captionColorSuccess       |
+| placeholderColorDefault | Цвет текста плейсхолдера по умолчанию        | placeholderColorDefault   |
+| placeholderColorError   | Цвет текста плейсхолдера для состояния ошибки| placeholderColorError     |
+| placeholderColorWarning | Цвет текста плейсхолдера для состояния предупреждения | placeholderColorWarning   |
+| placeholderColorSuccess | Цвет текста плейсхолдера для состояния успеха| placeholderColorSuccess   |
+| textBeforeColor         | Цвет текста перед элементом                  | textBeforeColor           |
+| textAfterColor          | Цвет текста после элемента                   | textAfterColor            |
+
+### Индикатор в iOS
+
+Поведение определяется переопределением функций
+```
+    func indicatorPadding(labelPlacement: TextFieldLabelPlacement, requiredPlacement: TextFieldRequiredPlacement, layout: TextFieldLayout) -> CGFloat // горизонтальный отступ
+    func indicatorYOffset(labelPlacement: TextFieldLabelPlacement, requiredPlacement: TextFieldRequiredPlacement, layout: TextFieldLayout) -> CGFloat // вертикальный отступ
+```
+
+В реализации перечисляются отступы для комбинации состояний `TextFieldLabelPlacement`, `TextFieldRequiredPlacement`, `TextFieldLayout` для каждого размера.
+
+
 ### Структура Invariant
 
 
