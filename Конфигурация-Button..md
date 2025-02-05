@@ -16,14 +16,14 @@
 
 ### Структура color вариации 
 
-| Поле            | Описание                                                                                              | Тип Данных       | XML (аттрибут)    | Compose         | iOS             |
-| --------------- | ----------------------------------------------------------------------------------------------------- | ---------------- | ----------------- | --------------- | --------------- |
-| contentColor    | Цвет контента (label + value + icon + spinner). Позволяет задать цвет одним параметром. Для удобства. | InteractiveColor | -                 | contentColor    | -               |
-| backgroundColor | Цвет фона кнопки                                                                                      | InteractiveColor | backgroundTint    | backgroundColor | backgroundColor |
-| labelColor      | Цвет основного текста                                                                                 | InteractiveColor | android:textColor | labelColor      | titleColor      |
-| valueColor      | Цвет дополнительного текста                                                                           | InteractiveColor | sd_valueTextColor | valueColor      | subtitleColor   |
-| iconColor       | Цвет иконки                                                                                           | InteractiveColor | sd_iconTint       | iconColor       | iconColor       |
-| spinnerColor    | Цвет индикатора загрузки                                                                              | InteractiveColor | sd_spinnerTint    | spinnerColor    | spinnerColor    |
+| Поле            | Описание                                                                                              | Тип Данных       | XML (аттрибут)    | Compose         | iOS             | Web (параметр)        |
+|-----------------|-------------------------------------------------------------------------------------------------------|------------------|-------------------|-----------------|-----------------|-----------------------|
+| contentColor    | Цвет контента (label + value + icon + spinner). Позволяет задать цвет одним параметром. Для удобства. | InteractiveColor | -                 | contentColor    | -               | -                     |
+| backgroundColor | Цвет фона кнопки                                                                                      | InteractiveColor | backgroundTint    | backgroundColor | backgroundColor | buttonBackgroundColor |
+| labelColor      | Цвет основного текста                                                                                 | InteractiveColor | android:textColor | labelColor      | titleColor      | buttonColor           |
+| valueColor      | Цвет дополнительного текста                                                                           | InteractiveColor | sd_valueTextColor | valueColor      | subtitleColor   | buttonValueColor      |
+| iconColor       | Цвет иконки                                                                                           | InteractiveColor | sd_iconTint       | iconColor       | iconColor       | -                     |
+| spinnerColor    | Цвет индикатора загрузки                                                                              | InteractiveColor | sd_spinnerTint    | spinnerColor    | spinnerColor    | buttonSpinnerColor    |
 
 ### Структура InteractiveColor
 
