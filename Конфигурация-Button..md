@@ -1,18 +1,18 @@
 ### Структура size вариации: 
 
-|     Поле     |           Описание           |    Тип данных     |     XML (аттрибут)     | Compose (параметр) |   iOS(параметр)    |
-| :----------: | :--------------------------: | :---------------: | :--------------------: | :----------------: | :----------------: |
-|    shape     |         форма кнопки         | токен скругления  |   sd_shapeAppearance   |       shape        |    cornerRadius    |
-|  labelStyle  |    стиль основного текста    | токен типографики | android:textAppearance |     labelStyle     |  titleTypography   |
-|  valueStyle  | стиль дополнительного текста | токен типографики |           -            |     valueStyle     | subtitleTypography |
-|    height    |        высота кнопки         |      number       |   android:minHeight    |       height       |       height       |
-| paddingStart | отступ от начала до контента |      number       |  android:paddingStart  |      paddings      |      paddings      |
-|  paddingEnd  | отступ от контента до конца  |      number       |       paddingEnd       |      paddings      |      paddings      |
-|   minWidth   |  минимальная ширина кнопки   |      number       |    android:minWidth    |      minWidth      |         -          |
-|   iconSize   |        размер иконки         |      number       |      sd_iconSize       |      iconSize      |      iconSize      |
-| spinnerSize  |  размер индикатора загрузки  |      number       |     sd_spinnerSize     |    spinnerSize     |    spinnerSize     |
-|  iconMargin  |  отступ от иконки до текста  |      number       |     sd_iconPadding     |     iconMargin     | iconHorizontalGap  |
-| valueMargin  |   отступ от label до value   |      number       |    sd_valuePadding     |    valueMargin     | titleHorizontalGap |
+|     Поле     |           Описание           |    Тип данных     |     XML (аттрибут)     | Compose (параметр) |   iOS (параметр)    |   Web (параметр)   |
+| :----------: | :--------------------------: | :---------------: | :--------------------: | :----------------: | :-----------------: | :----------------: |
+|    shape     |         форма кнопки         | токен скругления  |   sd_shapeAppearance   |       shape        |    cornerRadius     | buttonRadius |
+|  labelStyle  |    стиль основного текста    | токен типографики | android:textAppearance |     labelStyle     |  titleTypography    | buttonFontFamily, buttonFontSize, buttonFontStyle, buttonFontWeight, buttonLetterSpacing, buttonLineHeight |
+|  valueStyle  | стиль дополнительного текста | токен типографики |           -            |     valueStyle     | subtitleTypography  | -  |
+|    height    |        высота кнопки         |      number       |   android:minHeight    |       height       |       height        | buttonHeight |
+| paddingStart | отступ от начала до контента |      number       |  android:paddingStart  |      paddings      |      paddings       | buttonPadding |
+|  paddingEnd  | отступ от контента до конца  |      number       |       paddingEnd       |      paddings      |      paddings       | buttonPadding |
+|   minWidth   |  минимальная ширина кнопки   |      number       |    android:minWidth    |      minWidth      |         -           | buttonWidth |
+|   iconSize   |        размер иконки         |      number       |      sd_iconSize       |      iconSize      |      iconSize       | - |
+| spinnerSize  |  размер индикатора загрузки  |      number       |     sd_spinnerSize     |    spinnerSize     |    spinnerSize      | buttonSpinnerSize |
+|  iconMargin  |  отступ от иконки до текста  |      number       |     sd_iconPadding     |     iconMargin     | iconHorizontalGap   | buttonLeftContentMargin, buttonRightContentMargin |
+| valueMargin  |   отступ от label до value   |      number       |    sd_valuePadding     |    valueMargin     | titleHorizontalGap  | buttonValueMargin |
 
 ### Структура color вариации 
 
