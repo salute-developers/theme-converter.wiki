@@ -9,7 +9,7 @@
 | toggleThumbColor       | Цвет подвичной части тоггла           | Токен цвета       | sd_buttonThumbColor          | thumbColor                              | -                  |
 | toggleThumbWidth       | Ширина подвижной части тоггла         | number            | -                            | thumbDiameter                           | -                  |
 | toggleThumbHeight      | Высота подвижной части тоггла         | number            | -                            | thumbDiameter                           | -                  |
-| togglePadding          | Отступ между кнопкой и текстом        | number            | android:drawablePadding      | horizontalSpacing                       | -                  |
+| textPadding            | Отступ между кнопкой и текстом        | number            | android:drawablePadding      | horizontalSpacing                       | -                  |
 | labelStyle             | Стиль текста лейбла                   | Токен типографики | android:textAppearance       | labelStyle                              | titleTypography    |
 | descriptionStyle       | Стиль текста описания                 | Токен типографики | sd_descriptionTextAppearance | descriptionStyle                        | subtitleTypography |
 | descriptionPadding     | Отступ между лейблом и описанием      | number            | sd_descriptionPadding        | verticalSpacing                         | verticalGap        |
