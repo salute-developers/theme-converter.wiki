@@ -14,7 +14,6 @@
 |iconMargin|отступ от иконки до текста|number|sd_iconPadding|iconMargin|conHorizontalGap      |
 |valueMargin|отступ от label до value|number|sd_valuePadding|valueMargin|titleHorizontalGap    |
 |counterMargin|отступ от label до counter|number|sd_counterPadding|valueMargin|counterHorizontalGap|
-|contentColor|Цвет контента (label + value + icon + spinner). Позволяет задать цвет одним параметром. Для удобства.|InteractiveColor|-|contentColor|-|
 |backgroundColor |Цвет фона кнопки|InteractiveColor|backgroundTint|backgroundColor|backgroundColor|
 |labelColor|Цвет основного текста|InteractiveColor|android:textColor|labelColor|titleColor|
 |valueColor|Цвет дополнительного текста|InteractiveColor|sd_valueTextColor|valueColor| subtitleColor|
