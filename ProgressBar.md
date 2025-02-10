@@ -1,0 +1,8 @@
+| Поле             | Описание                    | Тип данных              | Xml (атрибут)                                   | Compose (параметр)     | IOS (параметр)        |
+| ---------------- | --------------------------- | ----------------------- | ----------------------------------------------- | ---------------------- | --------------------- |
+| indicatorColor   | Цвет индикатора прогресса   | Токен цвета / градиента | android:progressTint / android:progressDrawable | indicatorColor         | tintFillStyle         |
+| backgroundColor  | Цвет фона                   | Токен цвета             | android:backgroundTint                          | backgroundColor        | trackColor            |
+| backgroundHeight | Высота фона                 | number                  | android:maxHeight                               | backgroundHeight       | height                |
+| indicatorHeight  | Высота индикатора прогресса | number                  | -                                               | indicatorHeight        | indicatorHeight       |
+| indicatorShape   | Форма индикатороа прогресса | Токен формы             | sd_shapeAppearance                              | indicatorCornerRadius  | indicatorCornerRadius |
+| backgroundShape  | Форма фона                  | Токен формы             | sd_shapeAppearance                              | backgroundCornerRadius | cornerRadius          |
