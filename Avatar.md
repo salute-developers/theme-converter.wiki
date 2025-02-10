@@ -1,0 +1,17 @@
+| Поле                | Описание                                      | Тип данных                  | Xml (атрибут)                              | Compose (параметр)  | IOS (параметр)      |
+| ------------------- | --------------------------------------------- | --------------------------- | ------------------------------------------ | ------------------- | ------------------- |
+| background          | Фон аватара                                   | Токен градиента/Токен цвета | android:background / androidBackgroundTint | -                   | backgroundFillStyle |
+| shape               | Форма аватара                                 | Токен формы                 | sd_shapeAppearance                         | shape               | -                   |
+| width               | Ширина аватара                                | number                      | android:maxWidth/android:minWidth          | size                | avatarSize          |
+| height              | Высота аватара                                | number                      | android:maxHeight/android:minHeight        | size                | avatarSize          |
+| textStyle           | Стиль текста-заглушки                         | Токен типографики           | android:textAppearance                     | textStyle           | textTypography      |
+| textColor           | Цвет текст-заглушки                           | Токен цвета/Токен градиента | -                                          | textColor           | textFillStyle       |
+| actionColor         | Цвет иконки action                            | Токен цвета                 | sd_actionTint                              | actionColor         | -                   |
+| actionScrimColor    | Цвет подложки action                          | Токен цвета                 | sd_actionScrimColor                        | actionScrimColor    | -                   |
+| actionSize          | Размер иконки action                          | number                      | sd_actionSize                              | actionSize (w, h)   | -                   |
+| statusOffsetX       | Смещение статуса по оси X                     | number                      | sd_statusOffsetX                           | statusOffset        | statusInsets        |
+| statusOffsetY       | Смещение статуса по оси Y                     | number                      | sd_statusOffsetY                           | statusOffset        | statusInsets        |
+| statusStyle         | Стиль индикатора статуса                      | Ссылка на стиль             | -                                          | -                   | -                   |
+| inactiveStatusColor | Цвет индикатор статуса в неактивном состоянии | Токен цвета                 | sd_statusColor                             | inactiveStatusColor | offlineStatusColor  |
+| counterStyle        | Стиль счетчика                                | Ссылка на стиль             | -                                          | -                   | -                   |
+| badgeStyle          | Стиль бейджа                                  | Ссылка на стиль             | -                                          | -                   | -                   |
