@@ -1,5 +1,6 @@
 | Поле                          | Описание                                          | Тип данных        | Xml (атрибут)                | Compose (параметр)       | IOS (параметр)     |
 | ----------------------------- | ------------------------------------------------- | ----------------- | ---------------------------- | ------------------------ | ------------------ |
+| togglePadding                 | Внутренний отступ тоггла                          | number            | sd_buttonPadding             | innerCheckBoxPadding     | -                  |
 | toggleShape                   | Форма тоггла                                      | Токен скругления  | -                            | controlRadius            | -                  |
 | toggleColor                   | Цвет заливки тоггла                               | Токен цвета       | sd_buttonBoxColor            | checkedColor             | imageTintColor     |
 | toggleBorderColor             | Цвет бордера тоггла                               | Токен цвета       | sd_buttonBorderColor         | idleColor / focusedColor | -                  |
@@ -15,7 +16,7 @@
 | toggleIndeterminateIconColor  | Цвет indeterminate иконки тоггла                  | Токен цвета       | sd_buttonMarkColor           | baseColor                | -                  |
 | toggleIndeterminateIconWidth  | Ширина indeterminate иконки тоггла                | number            | -                            | -                        | -                  |
 | toggleIndeterminateIconHeight | Высота indeterminate иконки тоггла                | number            | -                            | -                        | -                  |
-| togglePadding                 | Отступ между кнопкой и текстом                    | number            | android:drawablePadding      | horizontalSpacing        | horizontalGap      |
+| textPadding                   | Отступ между кнопкой и текстом                    | number            | android:drawablePadding      | horizontalSpacing        | horizontalGap      |
 | labelStyle                    | Стиль текста лейбла                               | Токен типографики | android:textAppearance       | labelStyle               | titleTypography    |
 | descriptionStyle              | Стиль текста описания                             | Токен типографики | sd_descriptionTextAppearance | descriptionStyle         | subtitleTypography |
 | descriptionPadding            | Отступ между лейблом и описанием                  | number            | sd_descriptionPadding        | verticalSpacing          | verticalGap        |
