@@ -4,7 +4,7 @@
 |----------------|-------------------------------|--------------------|------------------------|--------------------|----------------------|
 |shape|форма кнопки|токен скругления|sd_shapeAppearance|shape|shapeStyle|
 |labelStyle|стиль основного текста|токен типографики|android:textAppearance|labelStyle|titleTypography|
-|valueStyle|стиль дополнительного текста|токен типографики|-|valueStyle|subtitleTypography|
+|valueStyle|стиль дополнительного текста|токен типографики|android:textAppearance|valueStyle|subtitleTypography|
 |minHeight|высота кнопки|number|android:minHeight|height|height|
 |paddingStart|отступ от начала до контента|number|android:paddingStart|paddings|paddings|
 |paddingEnd|отступ от контента до конца|number|paddingEnd|paddings|paddings|
