@@ -6,5 +6,5 @@
 | shape            | Форма компонента          | Токен формы     | sd_shapeAppearance/<br>sd_shapeAppearanceAdjustment | -                  | cornerRadius          |
 | paddingStart     | Внутренний отступ вначале | number          | android:paddingStart                                | -                  | paddings              |
 | paddingEnd       | Внутренний отступ вконце  | number          | android:paddingEnd                                  | -                  | paddings              |
-| paddintTop       | Внутренний отступ сверху  | number          | android:paddingTop                                  | -                  | paddings              |
+| paddingTop       | Внутренний отступ сверху  | number          | android:paddingTop                                  | -                  | paddings              |
 | paddingBottom    | Внутренний отступ снизу   | number          | android:paddingBottom                               | -                  | paddings              |
